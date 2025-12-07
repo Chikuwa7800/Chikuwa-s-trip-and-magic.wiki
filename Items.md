@@ -26,7 +26,6 @@
 * <img width="16" height="16" alt="copper" src="https://github.com/user-attachments/assets/9baf0844-94f8-4f86-8059-57a9e4a88772" /> Copper Glaive
 * <img width="16" height="16" alt="copper_knife" src="https://github.com/user-attachments/assets/6cf68d98-b5e1-4088-9660-297072ffb429" /> Copper Knife
 * <img width="16" height="16" alt="copper_spear" src="https://github.com/user-attachments/assets/820fe5ff-2d39-48e5-8ba2-0f89b5191003" /> Copper Lance
-* <img width="16" height="16" alt="cutting_board" src="https://github.com/user-attachments/assets/26558bf2-5b01-44f0-8b43-cb4a046384fb" /> Cutting Board
 * <img width="16" height="16" alt="diamond" src="https://github.com/user-attachments/assets/e485e648-a8b9-4579-9eba-5df603c8411d" /> Diamond Glaive
 * <img width="16" height="16" alt="diamond_knife" src="https://github.com/user-attachments/assets/fbc0da44-d3f5-48a1-84b1-96d0a287bb11" /> Diamond Knife
 * <img width="16" height="16" alt="diamond_spear" src="https://github.com/user-attachments/assets/95789011-3322-40fb-a558-bf5ecdee891b" /> Diamond Lance
