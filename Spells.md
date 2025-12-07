@@ -65,3 +65,5 @@
 <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 </table>
+
+<p align="center"><a href="https://github.com/Chikuwa7800/Chikuwa-s-trip-and-magic/wiki/Wiki-Home"><img width="150" align="center" src="https://github.com/user-attachments/assets/a628afda-95cf-42eb-9f15-4af86ca8dcbe" alt="Go Back" /></a></p>
