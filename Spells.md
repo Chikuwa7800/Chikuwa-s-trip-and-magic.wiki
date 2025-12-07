@@ -57,7 +57,7 @@
 </table>
 ### Level 3
 <table  border="1">
-<tr><th>Spell Name</th><th>Element</th><th>Damage</th><th>Cooldown</th><th>How to Cast</th><th>Description</th><th>Looks</th></tr>
+<tr><th>Spell Name</th><th>Element</th><th>Damage</th><th>Cooldown</th><th>How to Cast</th><th>Description</th></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
