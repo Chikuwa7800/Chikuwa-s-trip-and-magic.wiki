@@ -1,4 +1,4 @@
-<img width="500" height="281" alt="wiki" src="https://github.com/user-attachments/assets/2782aabe-5ec1-4075-81d2-40af9e46f1e9" />
+<img width="500" height="281" alt="wiki" src="https://github.com/user-attachments/assets/d35962fb-bcd7-4d9c-a56b-0a7d0f80e167" />
 <h1>Welcome to The Chikuwa's Trip and Magic Wiki!</h1>
 
 <p>This is the official wiki for Trip and Magic information.</p>
