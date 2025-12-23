@@ -36,7 +36,7 @@
 # List of spells
 ### Level 1
 <table  border="1">
-<tr><th>Spell Name</th><th>Element</th><th>Damage</th><th>Cooldown</th><th>How to Cast</th><th>Description</th></tr>
+<tr><th>Spell Name</th><th>Element</th><th>Damage</th><th>CT</th><th>How to Cast</th><th>Description</th></tr>
 <tr><td>Volt Strike</td><td><img width="16" height="16" alt="bolt" src="https://github.com/user-attachments/assets/c1f8e81e-662a-4dd6-92b4-85d0124779a2" /> Bolt</td><td>5</td><td>1 sec</td><td>Right Click</td><td>Shoots a small, fast ball of lightning forward.</td></tr>
 <tr><td>Blaze Flare</td><td><img width="16" height="16" alt="fire" src="https://github.com/user-attachments/assets/f378f140-e5e3-47d6-8e60-6ecdee59f908" /> Fire</td><td>5</td><td>1 sec</td><td>Right Click</td><td>Shoots a small ball of fire forward. It removes when hit by water.</td></tr>
 <tr><td>Frost Bullet</td><td><img width="16" height="16" alt="ice" src="https://github.com/user-attachments/assets/01bbff46-0648-4877-a4b5-81e4b52e8b18" /> Ice</td><td>5</td><td>1 sec</td><td>Right Click</td><td>Shoots a small ball of ice forward, freezing water.</td></tr>
@@ -47,7 +47,7 @@
 
 ### Level 2
 <table  border="1">
-<tr><th>Spell Name</th><th>Element</th><th>Damage</th><th>Cooldown</th><th>How to Cast</th><th>Description</th></tr>
+<tr><th>Spell Name</th><th>Element</th><th>Damage</th><th>CT</th><th>How to Cast</th><th>Description</th></tr>
 <tr><td>Thunder Screen</td><td><img width="16" height="16" alt="bolt" src="https://github.com/user-attachments/assets/c1f8e81e-662a-4dd6-92b4-85d0124779a2" /> Bolt</td><td>5</td><td>5 sec</td><td>Left Shift + Right Click</td><td><p>Slows entities within a 5-block radius</p><p>and causes the player's screen to be blanked out for 0.5 seconds.</p></td></tr>
 <tr><td>Flame Blast</td><td><img width="16" height="16" alt="fire" src="https://github.com/user-attachments/assets/f378f140-e5e3-47d6-8e60-6ecdee59f908" /> Fire</td><td>3.4~31</td><td>5 sec</td><td>Left Shift + Right Click</td><td><p>Summon a large fireball.</p><p>Can decide the direction to shoot.</p></td></tr>
 <tr><td>Hiber Latch</td><td><img width="16" height="16" alt="ice" src="https://github.com/user-attachments/assets/01bbff46-0648-4877-a4b5-81e4b52e8b18" /> Ice</td><td>6</td><td>7.5秒</td><td>Left Shift + Right Click</td><td><p>Summon a large block of ice that damage within a 2.5 block radius.</p><p>Immobilizes entities within range for a short period of time.</p></td></tr>
