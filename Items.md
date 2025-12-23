@@ -48,7 +48,7 @@
 * <img width="16" height="16" alt="hat2" src="https://github.com/user-attachments/assets/3ea76d55-d89a-4178-a8db-47620d828723" /> Ice Wizard's Hat
 * <img width="16" height="16" alt="iron" src="https://github.com/user-attachments/assets/ed569237-288b-4d7f-a179-091d63362f85" /> Iron Glaive
 * <img width="16" height="16" alt="iron_knife" src="https://github.com/user-attachments/assets/5c614c94-af86-4418-afbb-5c2e4f5f53a5" /> Iron Knife
-* <img width="16" height="16" alt="iron_spear" src="https://github.com/user-attachments/assets/0ff1dd64-150a-4adf-9b75-e9c49832e520" /> Iron Spear
+* <img width="16" height="16" alt="iron_spear" src="https://github.com/user-attachments/assets/0ff1dd64-150a-4adf-9b75-e9c49832e520" /> Iron Lance
 * <img width="16" height="16" alt="mana_up" src="https://github.com/user-attachments/assets/482070a9-071d-4018-b984-eebb0f6b601e" /> Magic Core [Add MP capacity]
 * <img width="16" height="16" alt="mana_health_up" src="https://github.com/user-attachments/assets/282d2d18-cf90-4a66-ab08-5cbbcb8212d4" /> Magic Core [Strengthen MP recovery power]
 * <img width="16" height="16" alt="temp" src="https://github.com/user-attachments/assets/ce168ca3-9121-42ff-a57d-bc62fabc1457" /> Magic Staff
@@ -80,7 +80,7 @@
 * <img width="16" height="16" alt="hat4" src="https://github.com/user-attachments/assets/166d9a5c-959c-4d7b-aa8e-57db9b70da9f" /> Water Wizard's Hat
 * <img width="16" height="16" alt="wood" src="https://github.com/user-attachments/assets/e7cd7375-5304-4b03-a957-d2f77e5fe71d" /> Wooden Glaive
 * <img width="16" height="16" alt="wooden_knife" src="https://github.com/user-attachments/assets/8e6a5587-5f54-4fef-9785-76c6afa5f379" /> Wooden Knife
-* <img width="16" height="16" alt="wooden_spear" src="https://github.com/user-attachments/assets/afc29749-18ef-48d2-9e82-1564b56353cb" /> Wooden Spear
+* <img width="16" height="16" alt="wooden_spear" src="https://github.com/user-attachments/assets/afc29749-18ef-48d2-9e82-1564b56353cb" /> Wooden Lance
 
 ### Unimplemented items
 * <img width="16" height="16" alt="diamond_upgrade" src="https://github.com/user-attachments/assets/e87ffa9e-d052-46d3-9a4f-716839f86d5a" /> Magic Upgrade Lv.4
